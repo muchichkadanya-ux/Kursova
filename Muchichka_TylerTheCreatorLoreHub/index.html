@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
+  <title>Tyler Lore Hub</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+      <a href="index.html" class="logo">TYLER LORE HUB</a>
+
+      <button class="menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="main-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="main-navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link active">
+              <img src="img/home-icon.svg" alt="" class="nav-icon">            
+              <span>Головна</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="discography.html" class="nav-link">
+              <img src="img/vinyl-icon.svg" alt="" class="nav-icon">
+              <span>Дискографія</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="gallery.html" class="nav-link">
+              <img src="img/picture-icon.svg" alt="" class="nav-icon">
+              <span>Галерея</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="biography.html" class="nav-link">
+              <img src="img/archive-icon.svg" alt="" class="nav-icon">
+              <span>Біографія</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <img src="img/search-icon.svg" alt="Search" class="search-icon">
+        <input type="text" placeholder="Search track or album...">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Gallery / Collage Section -->
+    <section class="hero-gallery">
+      <div class="container hero-container">
+        <!-- Замість картинки можна підставити колаж асетів -->
+        <img src="img/collage-main-banner.png.jpg" alt="Tyler Collages" class="hero-image">
+      </div>
+      <!-- Banner Section -->
+      <div class="banner-section">
+        <div class="container">
+          <h1 class="main-title">WELCOME TO THE LORE HUB</h1>
+          <p class="main-subtitle">Досліджуй еволюцію персонажів, музику та естетику Тайлера</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Cards Section -->
+    <section class="cards-section">
+      <div class="container cards-container">
+        <h2 class="section-title">Досліджуй Tyler Lore Hub</h2>
+        
+        <!-- Card 1 -->
+        <div class="card card-left">
+          <div class="card-image-wrapper">
+            <img src="img/TylerAlbums.jpg" alt="Дивитися творчість">
+          </div>
+          <a href="discography.html" class="card-btn btn-cream">Дивитися творчість</a>
+        </div>
+
+        <!-- Card 2 (Center) -->
+        <div class="card card-center">
+          <div class="card-image-wrapper green-bg">
+            <img src="img/st%20chroma%20profile%20picture.jpg" alt="Читати історію">
+          </div>
+          <a href="biography.html" class="card-btn btn-green">Читати історію</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card card-right">
+          <div class="card-image-wrapper">
+            <img src="img/Toncar.jpg" alt="Дивитися фото">
+          </div>
+          <a href="gallery.html" class="card-btn btn-cream">Дивитися фото</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="copyright">Копірайт «© 2026 The Lore Hub»</p>
+      <div class="socials">
+        <a href="#" class="social-link"><img src="img/apple-music.png" alt="Apple Music"> Apple Music</a>
+        <a href="#" class="social-link"><img src="img/spotik.png" alt="Spotify"> Spotify</a>
+        <a href="#" class="social-link"><img src="img/TikTok_Logo_1.png" alt="TikTok"> TikTok</a>
+        <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.png" alt="Instagram"></a>
+        <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>                     
