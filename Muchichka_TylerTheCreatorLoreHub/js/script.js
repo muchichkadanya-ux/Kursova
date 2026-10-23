@@ -1,6 +1,6 @@
 const menuToggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.nav');
-const interactiveElements = document.querySelectorAll('a, button');
+const interactiveElements = document.querySelectorAll('a, button, .album-card');
 
 function toggleMenu() {
 	const isOpen = navigation.classList.toggle('is-open');
@@ -12,8 +12,7 @@ function toggleMenu() {
 menuToggle.addEventListener('click', toggleMenu);
 
 interactiveElements.forEach((element) => {
-	element.addEventListener('click', (event) => {
-		event.preventDefault();
+	element.addEventListener('click', () => {
 		element.classList.remove('is-pressed');
 		void element.offsetWidth;
 		element.classList.add('is-pressed');

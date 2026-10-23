@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Tyler Lore Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body class="gallery-page">
+  <header class="header">
+    <div class="header-container">
+      <a href="index.html" class="logo">TYLER LORE HUB</a>
+
+      <button class="menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="main-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="main-navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">
+              <img src="img/home-icon.svg" alt="" class="nav-icon">
+              <span>Головна</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="discography.html" class="nav-link">
+              <img src="img/vinyl-icon.svg" alt="" class="nav-icon">
+              <span>Дискографія</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="gallery.html" class="nav-link active">
+              <img src="img/picture-icon.svg" alt="" class="nav-icon">
+              <span>Галерея</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="biography.html" class="nav-link">
+              <img src="img/archive-icon.svg" alt="" class="nav-icon">
+              <span>Біографія</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="search-bar">
+        <img src="img/search-icon.svg" alt="Search" class="search-icon">
+        <input type="text" placeholder="Search track or album...">
+      </div>
+    </div>
+  </header>
+
+  <main class="gallery-main">
+    <section class="gallery-top-banner">
+      <div class="gallery-banner-inner">
+        <h1>Візуальний архів &amp; Лукбуки</h1>
+      </div>
+    </section>
+
+    <section class="gallery-showcase">
+      <div class="gallery-showcase-inner">
+        <h2>Переглянути фотоархів</h2>
+
+        <div class="gallery-grid">
+          <article class="gallery-card gallery-card--portrait">
+            <div class="gallery-photo">
+              <img src="img/Tlook1.jpg" alt="Tyler in photoshoot">
+            </div>
+            <div class="gallery-card-label">3 фотосесій</div>
+          </article>
+
+          <article class="gallery-card gallery-card--le-fleur">
+            <div class="gallery-photo">
+              <img src="img/Tlook2.jpg" alt="Le Fleur style">
+            </div>
+            <div class="gallery-card-caption">Le Fleur</div>
+          </article>
+
+          <article class="gallery-card gallery-card--concert">
+            <div class="gallery-photo">
+              <img src="img/Tlook4.jpg" alt="Tyler at concert">
+            </div>
+            <div class="gallery-card-label">3 концертів</div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer gallery-footer">
+    <div class="container footer-container">
+      <p class="copyright">Копірайт «© 2026 The Lore Hub»</p>
+      <div class="socials">
+        <a href="#" class="social-link"><img src="img/apple-music.png" alt="Apple Music"> Apple Music</a>
+        <a href="#" class="social-link"><img src="img/spotik.png" alt="Spotify"> Spotify</a>
+        <a href="#" class="social-link"><img src="img/TikTok_Logo_1.png" alt="TikTok"> TikTok</a>
+        <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.png" alt="Instagram"></a>
+        <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
