@@ -17,6 +17,37 @@ if (menuToggle && navigation) {
 	menuToggle.addEventListener('click', toggleMenu);
 }
 
+navigation?.querySelectorAll('a').forEach((link) => {
+	link.addEventListener('click', () => {
+		navigation.classList.remove('is-open');
+		menuToggle?.setAttribute('aria-expanded', 'false');
+		menuToggle?.setAttribute('aria-label', 'Відкрити меню');
+	});
+});
+
+document.addEventListener('keydown', (event) => {
+	if (event.key === 'Escape' && navigation?.classList.contains('is-open')) {
+		navigation.classList.remove('is-open');
+		menuToggle?.setAttribute('aria-expanded', 'false');
+		menuToggle?.focus();
+	}
+});
+
+const searchInput = document.querySelector('.search-bar input');
+
+if (searchInput) {
+	searchInput.addEventListener('input', () => {
+		const query = searchInput.value.trim().toLocaleLowerCase('uk');
+		const searchableCards = document.querySelectorAll('.card, .album-card');
+
+		searchableCards.forEach((card) => {
+			const matches = card.textContent?.toLocaleLowerCase('uk').includes(query);
+			card.closest('.swiper-slide')?.toggleAttribute('hidden', !matches);
+			card.toggleAttribute('hidden', !matches);
+		});
+	});
+}
+
 function initializeEntranceAnimations() {
 	const entranceElements = document.querySelectorAll(
 		'.header, .hero-image, .main-title, .main-subtitle, .cards-section, ' +
@@ -52,3 +83,46 @@ interactiveElements.forEach((element) => {
 		}, 300);
 	});
 });
+
+const albumCarousel = document.querySelector('.album-carousel');
+
+if (albumCarousel && typeof Swiper !== 'undefined') {
+	new Swiper(albumCarousel, {
+		slidesPerView: 1.15,
+		spaceBetween: 14,
+		slidesPerGroup: 1,
+		touchRatio: 1,
+		grabCursor: true,
+		keyboard: {
+			enabled: true,
+		},
+		a11y: {
+			enabled: true,
+			prevSlideMessage: 'Попередній альбом',
+			nextSlideMessage: 'Наступний альбом',
+		},
+		pagination: {
+			el: albumCarousel.querySelector('.album-carousel-pagination'),
+			type: 'bullets',
+			clickable: true,
+		},
+		navigation: {
+			nextEl: albumCarousel.querySelector('.swiper-button-next'),
+			prevEl: albumCarousel.querySelector('.swiper-button-prev'),
+		},
+		breakpoints: {
+			480: {
+				slidesPerView: 2,
+				spaceBetween: 16,
+			},
+			768: {
+				slidesPerView: 3,
+				spaceBetween: 18,
+			},
+			1100: {
+				slidesPerView: 4,
+				spaceBetween: 18,
+			},
+		},
+	});
+}

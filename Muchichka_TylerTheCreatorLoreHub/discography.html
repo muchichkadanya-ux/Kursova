@@ -7,6 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <title>Tyler Lore Hub | Дискографія</title>
 </head>
 
@@ -65,46 +66,70 @@
                 <h2>Оберіть альбом</h2>
             </div>
 
-            <div class="album-grid">
-                <article class="album-card album-card--portrait album-card--goblin">
-                    <img src="img/cover-goblin.jpg" alt="Goblin">
-                    <span class="album-title album-title--pink">GOBLIN</span>
-                </article>
+            <div class="album-carousel swiper" aria-label="Альбоми Tyler, the Creator">
+                <div class="swiper-wrapper album-grid">
+                    <div class="swiper-slide">
+                        <article class="album-card album-card--portrait album-card--goblin">
+                            <img src="img/cover-goblin.jpg" alt="Goblin">
+                            <span class="album-title album-title--pink">GOBLIN</span>
+                        </article>
+                    </div>
 
-                <article class="album-card album-card--portrait album-card--wolf">
-                    <img src="img/cover-wolf1.jpg" alt="Wolf">
-                    <span class="album-title album-title--black">WOLF</span>
-                </article>
+                    <div class="swiper-slide">
+                        <article class="album-card album-card--portrait album-card--wolf">
+                            <img src="img/cover-wolf1.jpg" alt="Wolf">
+                            <span class="album-title album-title--black">WOLF</span>
+                        </article>
+                    </div>
 
-                <article class="album-card album-card--flower">
-                    <img src="img/cover-flowerboy.jpg" alt="Flower Boy">
-                    <span class="album-title album-title--orange">FLOWER BOY</span>
-                </article>
+                    <div class="swiper-slide">
+                        <article class="album-card album-card--flower">
+                            <img src="img/cover-flowerboy.jpg" alt="Flower Boy">
+                            <span class="album-title album-title--orange">FLOWER BOY</span>
+                        </article>
+                    </div>
 
-                <article class="album-card album-card--cherry">
-                    <img src="img/cover-cherrybomb.jpg" alt="Cherry Bomb">
-                    <span class="album-title album-title--pink album-title--stacked">CHERRY<br>BOMB</span>
-                </article>
+                    <div class="swiper-slide">
+                        <article class="album-card album-card--cherry">
+                            <img src="img/cover-cherrybomb.jpg" alt="Cherry Bomb">
+                            <span class="album-title album-title--pink album-title--stacked">CHERRY<br>BOMB</span>
+                        </article>
+                    </div>
 
-                <article class="album-card album-card--portrait album-card--igor">
-                    <img src="img/cover-igor.jpg" alt="Igor">
-                    <span class="album-title album-title--black">IGOR</span>
-                </article>
+                    <div class="swiper-slide">
+                        <article class="album-card album-card--portrait album-card--igor">
+                            <img src="img/cover-igor.jpg" alt="Igor">
+                            <span class="album-title album-title--black">IGOR</span>
+                        </article>
+                    </div>
 
-                <article class="album-card album-card--portrait album-card--last">
-                    <img src="img/cover-cbmyt.jpg" alt="Call Me If You Get Lost">
-                    <span class="album-title album-title--blue album-title--long">CALL ME IF YOU<br>GET LOST</span>
-                </article>
+                    <div class="swiper-slide">
+                        <article class="album-card album-card--portrait album-card--last">
+                            <img src="img/cover-cbmyt.jpg" alt="Call Me If You Get Lost">
+                            <span class="album-title album-title--blue album-title--long">CALL ME IF YOU<br>GET LOST</span>
+                        </article>
+                    </div>
 
-                <article class="album-card album-card--portrait album-card--chroma">
-                    <img src="img/cover-chroma+.jpg" alt="Chromakopia">
-                    <span class="album-title album-title--pink album-title--compact">CHROMAKOPIA</span>
-                </article>
+                    <div class="swiper-slide">
+                        <article class="album-card album-card--portrait album-card--chroma">
+                            <img src="img/cover-chroma+.jpg" alt="Chromakopia">
+                            <span class="album-title album-title--pink album-title--compact">CHROMAKOPIA</span>
+                        </article>
+                    </div>
 
-                <article class="album-card album-card--portrait album-card--dttg">
-                    <img src="img/cover-dttg.jpg" alt="Don't Tap the Glass">
-                    <span class="album-title album-title--black album-title--long">DON'T TAP<br>THE GLASS</span>
-                </article>
+                    <div class="swiper-slide">
+                        <article class="album-card album-card--portrait album-card--dttg">
+                            <img src="img/cover-dttg.jpg" alt="Don't Tap the Glass">
+                            <span class="album-title album-title--black album-title--long">DON'T TAP<br>THE GLASS</span>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="album-carousel-controls">
+                    <button class="swiper-button-prev album-carousel-button" type="button" aria-label="Попередній альбом"></button>
+                    <div class="swiper-pagination album-carousel-pagination"></div>
+                    <button class="swiper-button-next album-carousel-button" type="button" aria-label="Наступний альбом"></button>
+                </div>
             </div>
         </section>
     </main>
@@ -122,6 +147,7 @@
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
