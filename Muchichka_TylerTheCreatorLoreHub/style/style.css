@@ -4087,3 +4087,379 @@ body {
     text-align: center;
   }
 }
+
+/* Theme switch */
+:root {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  margin-left: 8px;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+  border: 2px solid #FFFFFF;
+  border-radius: 50%;
+  background: #171718;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  background: #E53935;
+  transform: scale(1.04);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid #D6C5C5;
+  outline-offset: 3px;
+}
+
+.theme-toggle:active {
+  transform: scale(0.96);
+}
+
+.theme-toggle-icon {
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* Dark theme */
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] .index-page,
+:root[data-theme="dark"] .discography-page,
+:root[data-theme="dark"] .gallery-page,
+:root[data-theme="dark"] .biography-page,
+:root[data-theme="dark"] .discography-main,
+:root[data-theme="dark"] .gallery-main,
+:root[data-theme="dark"] .biography-page-main {
+  background: #1A1A1A;
+  color: #FFFFFF;
+}
+
+:root[data-theme="dark"] .header,
+:root[data-theme="dark"] .footer {
+  background: #1A1A1A;
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+:root[data-theme="dark"] .logo {
+  color: #FFFFFF;
+}
+
+:root[data-theme="dark"] .theme-toggle {
+  border-color: #FFFFFF;
+  background: #171718;
+  color: #FFFFFF;
+}
+
+:root[data-theme="dark"] .index-page .hero-gallery,
+:root[data-theme="dark"] .index-page .cards-section,
+:root[data-theme="dark"] .discography-page,
+:root[data-theme="dark"] .discography-main,
+:root[data-theme="dark"] .gallery-page,
+:root[data-theme="dark"] .gallery-main,
+:root[data-theme="dark"] .gallery-showcase,
+:root[data-theme="dark"] .biography-page,
+:root[data-theme="dark"] .biography-page-main,
+:root[data-theme="dark"] .biography-content {
+  background: #1A1A1A;
+}
+
+:root[data-theme="dark"] .index-page .banner-section,
+:root[data-theme="dark"] .discography-title,
+:root[data-theme="dark"] .gallery-top-banner,
+:root[data-theme="dark"] .biography-hero {
+  background: #2D1F23;
+  color: #FFFFFF;
+  border-color: #E53935;
+}
+
+:root[data-theme="dark"] .index-page .card,
+:root[data-theme="dark"] .index-page .card-center,
+:root[data-theme="dark"] .discography-shell,
+:root[data-theme="dark"] .album-card,
+:root[data-theme="dark"] .gallery-photo,
+:root[data-theme="dark"] .biography-description,
+:root[data-theme="dark"] .biography-cta {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: #171718;
+  color: #FFFFFF;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+}
+
+:root[data-theme="dark"] .index-page .card-btn,
+:root[data-theme="dark"] .gallery-card-label,
+:root[data-theme="dark"] .gallery-card-caption,
+:root[data-theme="dark"] .album-title {
+  border-color: #171718;
+}
+
+:root[data-theme="dark"] .main-subtitle,
+:root[data-theme="dark"] .copyright,
+:root[data-theme="dark"] .biography-copy p {
+  color: #CCCCCC;
+}
+
+:root[data-theme="dark"] .nav-link,
+:root[data-theme="dark"] .search-bar {
+  background: #E0E0E0;
+  color: #1A1A1A;
+}
+
+:root[data-theme="dark"] .nav-link.active {
+  background: #D6C5C5;
+}
+
+:root[data-theme="dark"] .menu-toggle {
+  border-color: #FFFFFF;
+  background: #171718;
+}
+
+:root[data-theme="dark"] .menu-toggle span {
+  background: #FFFFFF;
+}
+
+/* Light theme */
+:root[data-theme="light"] body,
+:root[data-theme="light"] .index-page {
+  background: #F8D7DA;
+  color: #1A1A1A;
+}
+
+:root[data-theme="light"] .index-page .hero-gallery,
+:root[data-theme="light"] .index-page .cards-section {
+  background: #F8D7DA;
+}
+
+:root[data-theme="light"] .index-page .banner-section {
+  background: #2D1F23;
+  color: #FFFFFF;
+  border-color: #E53935;
+}
+
+:root[data-theme="light"] .theme-toggle {
+  border-color: #1A1A1A;
+  background: #FFFFFF;
+  color: #1A1A1A;
+}
+
+:root[data-theme="light"] .theme-toggle:hover,
+:root[data-theme="light"] .theme-toggle:focus-visible {
+  background: #D6C5C5;
+  color: #1A1A1A;
+}
+
+@media (max-width: 768px) {
+  .theme-toggle {
+    position: absolute;
+    top: 12px;
+    right: 68px;
+    z-index: 102;
+  }
+
+  .header {
+    position: relative;
+  }
+}
+
+/* Polished site theme */
+:root {
+  --theme-canvas: #F8D7DA;
+  --theme-surface: #FFFDFB;
+  --theme-elevated: #FFFFFF;
+  --theme-text: #1A1A1A;
+  --theme-muted: #5F5557;
+  --theme-border: rgba(26, 26, 26, 0.12);
+  --theme-header: #1A1A1A;
+  --theme-banner: #2D1F23;
+  --theme-accent: #E53935;
+}
+
+:root[data-theme="dark"] {
+  --theme-canvas: #201A1C;
+  --theme-surface: #2D2528;
+  --theme-elevated: #3A3034;
+  --theme-text: #FFF7F3;
+  --theme-muted: #D9CDD0;
+  --theme-border: rgba(255, 255, 255, 0.12);
+  --theme-header: #171718;
+  --theme-banner: #35282C;
+  --theme-accent: #F05A50;
+}
+
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] .index-page,
+:root[data-theme="dark"] .discography-page,
+:root[data-theme="dark"] .gallery-page,
+:root[data-theme="dark"] .biography-page {
+  background: var(--theme-canvas) !important;
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="dark"] .header,
+:root[data-theme="dark"] .footer {
+  background: var(--theme-header) !important;
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="dark"] .discography-main,
+:root[data-theme="dark"] .gallery-main,
+:root[data-theme="dark"] .biography-page-main {
+  background: var(--theme-canvas) !important;
+}
+
+:root[data-theme="dark"] .index-page .hero-gallery,
+:root[data-theme="dark"] .index-page .cards-section {
+  background: var(--theme-canvas) !important;
+}
+
+:root[data-theme="dark"] .index-page .banner-section,
+:root[data-theme="dark"] .discography-title,
+:root[data-theme="dark"] .gallery-top-banner,
+:root[data-theme="dark"] .biography-hero {
+  background: var(--theme-banner) !important;
+  color: var(--theme-text) !important;
+  border-color: var(--theme-accent) !important;
+}
+
+:root[data-theme="dark"] .index-page .card,
+:root[data-theme="dark"] .index-page .card-center,
+:root[data-theme="dark"] .discography-shell,
+:root[data-theme="dark"] .album-card,
+:root[data-theme="dark"] .gallery-showcase,
+:root[data-theme="dark"] .biography-description,
+:root[data-theme="dark"] .biography-cta {
+  border-color: var(--theme-border) !important;
+  background: var(--theme-elevated) !important;
+  color: var(--theme-text) !important;
+  box-shadow: 0 14px 34px rgba(10, 7, 8, 0.26) !important;
+}
+
+:root[data-theme="dark"] .gallery-page .gallery-showcase,
+:root[data-theme="dark"] .biography-page .biography-content,
+:root[data-theme="dark"] .discography-page .discography-main {
+  background: var(--theme-canvas) !important;
+}
+
+:root[data-theme="dark"] .gallery-page .gallery-photo,
+:root[data-theme="dark"] .card-image-wrapper,
+:root[data-theme="dark"] .album-card {
+  border-color: var(--theme-border) !important;
+  background: var(--theme-elevated) !important;
+}
+
+:root[data-theme="dark"] .gallery-card-label,
+:root[data-theme="dark"] .gallery-card-caption,
+:root[data-theme="dark"] .album-title,
+:root[data-theme="dark"] .album-card--last .album-title,
+:root[data-theme="dark"] .album-card--dttg .album-title {
+  color: var(--theme-text) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+:root[data-theme="dark"] .main-title,
+:root[data-theme="dark"] .section-title,
+:root[data-theme="dark"] .discography-title,
+:root[data-theme="dark"] .gallery-top-banner h1,
+:root[data-theme="dark"] .gallery-showcase h2,
+:root[data-theme="dark"] .biography-title {
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="dark"] .main-subtitle,
+:root[data-theme="dark"] .copyright,
+:root[data-theme="dark"] .biography-copy p,
+:root[data-theme="dark"] .biography-description,
+:root[data-theme="dark"] .discography-page p {
+  color: var(--theme-muted) !important;
+}
+
+:root[data-theme="dark"] .nav-link,
+:root[data-theme="dark"] .search-bar {
+  background: #F1E6E5 !important;
+  color: #1A1A1A !important;
+  border-color: rgba(26, 26, 26, 0.12) !important;
+}
+
+:root[data-theme="dark"] .nav-link.active {
+  background: #D6C5C5 !important;
+  color: #1A1A1A !important;
+}
+
+:root[data-theme="dark"] .nav-link:hover,
+:root[data-theme="dark"] .nav-link:focus-visible {
+  background: #FFFDFB !important;
+}
+
+:root[data-theme="dark"] .card-btn,
+:root[data-theme="dark"] .biography-cta {
+  border-color: #171718 !important;
+  box-shadow: 0 5px 0 #171718 !important;
+}
+
+:root[data-theme="dark"] .btn-cream {
+  background: #F1E6E5 !important;
+  color: #1A1A1A !important;
+}
+
+:root[data-theme="dark"] .btn-green {
+  background: #B96973 !important;
+  color: #FFFFFF !important;
+}
+
+:root[data-theme="dark"] .theme-toggle {
+  border-color: #FFF7F3 !important;
+  background: var(--theme-elevated) !important;
+  color: #FFF7F3 !important;
+  box-shadow: 0 5px 16px rgba(10, 7, 8, 0.28);
+}
+
+:root[data-theme="dark"] .theme-toggle:hover,
+:root[data-theme="dark"] .theme-toggle:focus-visible {
+  background: var(--theme-accent) !important;
+  color: #FFFFFF !important;
+}
+
+:root[data-theme="dark"] .card-image-wrapper.green-bg,
+:root[data-theme="light"] .card-image-wrapper.green-bg {
+  background: #D6C5C5 !important;
+}
+
+:root[data-theme="dark"] .card-image-wrapper.green-bg {
+  background: #B96973 !important;
+}
+
+:root[data-theme="dark"] .biography-facts {
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 16px;
+  background: #3A3034 !important;
+  box-shadow: 0 14px 34px rgba(10, 7, 8, 0.26) !important;
+}
+
+:root[data-theme="dark"] .biography-facts h2 {
+  color: #FFF7F3 !important;
+}
+
+:root[data-theme="dark"] .biography-facts li {
+  color: #D9CDD0 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+  padding: 7px 2px;
+}
+
+:root[data-theme="dark"] .biography-facts li:last-child {
+  border-bottom: 0;
+  margin-bottom: 0;
+}

@@ -1,6 +1,29 @@
 const menuToggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.nav');
 const interactiveElements = document.querySelectorAll('a, button, .album-card');
+const themeToggle = document.querySelector('.theme-toggle');
+
+function applyTheme(theme) {
+	document.documentElement.dataset.theme = theme;
+
+	if (!themeToggle) {
+		return;
+	}
+
+	const isDark = theme === 'dark';
+	themeToggle.setAttribute('aria-label', isDark ? 'Увімкнути світлу тему' : 'Увімкнути темну тему');
+	themeToggle.setAttribute('aria-pressed', String(isDark));
+	themeToggle.querySelector('.theme-toggle-icon')?.replaceChildren(document.createTextNode(isDark ? '☀' : '◐'));
+}
+
+const savedTheme = localStorage.getItem('tlh-theme');
+applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
+
+themeToggle?.addEventListener('click', () => {
+	const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+	applyTheme(nextTheme);
+	localStorage.setItem('tlh-theme', nextTheme);
+});
 
 function toggleMenu() {
 	if (!navigation || !menuToggle) {
