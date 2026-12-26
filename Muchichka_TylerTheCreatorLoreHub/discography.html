@@ -3,11 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style/style.css">
+    <meta name="description" content="Дискографія Tyler, the Creator із альбомними ерами, обкладинками та візуальними вкладками.">
+    <meta name="keywords" content="Tyler the Creator, дискографія, Goblin, Wolf, Cherry Bomb, Flower Boy, IGOR, CHROMAKOPIA">
+    <meta name="author" content="Tyler Lore Hub">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#F8D7DA">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Дискографія | Tyler Lore Hub">
+    <meta property="og:description" content="Від Goblin до Don’t Tap the Glass — візуальна еволюція альбомів Тайлера.">
+    <meta property="og:image" content="https://yourusername.github.io/Kursova/img/cover-chroma+.webp">
+    <meta property="og:locale" content="uk_UA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Дискографія | Tyler Lore Hub">
+    <meta name="twitter:description" content="Альбомні ери та візуальний лор Tyler, the Creator.">
+    <meta name="twitter:image" content="https://yourusername.github.io/Kursova/img/cover-chroma+.webp">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="static/css/b8.min.css">
+    <link rel="stylesheet" href="static/css/theme.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <title>Tyler Lore Hub | Дискографія</title>
 </head>
 
@@ -53,85 +69,116 @@
 
             <div class="search-bar">
                 <img src="img/search-icon.svg" alt="Search" class="search-icon">
-                <input type="text" placeholder="Search track or album...">
+                <input type="text" aria-label="Пошук треку або альбому" placeholder="Search track or album...">
             </div>
-            <button class="theme-toggle" type="button" aria-label="Увімкнути темну тему" title="Змінити тему">
+            <button class="theme-toggle" type="button" aria-label="Темна тема" aria-pressed="false" title="Змінити тему">
                 <span class="theme-toggle-icon" aria-hidden="true">◐</span>
             </button>
         </div>
     </header>
 
     <main class="discography-main">
-        <h1 class="discography-title">Дискографія</h1>
+        <section class="discography-hero" data-aos="fade-down" data-aos-duration="650">
+            <p class="page-section-eyebrow">Album archive</p>
+            <h1 class="discography-title">Дискографія</h1>
+        </section>
 
-        <section class="discography-shell">
-            <div class="discography-select">
-                <h2>Оберіть альбом</h2>
-            </div>
+        <section class="field-guide" id="field-guide" aria-labelledby="field-guide-title">
+            <div class="field-guide__inner">
+                <header class="field-guide__header">
+                    <p class="field-guide__eyebrow">Interactive Era Archive</p>
+                    <h2 id="field-guide-title">Tyler Era Archive</h2>
+                    <p>Обери альбомну епоху, переверни картки персонажів і відкрий довідник із лору.</p>
+                </header>
 
-            <div class="album-carousel swiper" aria-label="Альбоми Tyler, the Creator">
-                <div class="swiper-wrapper album-grid">
-                    <div class="swiper-slide">
-                        <article class="album-card album-card--portrait album-card--goblin">
-                            <img src="img/cover-goblin.jpg" alt="Goblin">
-                            <span class="album-title album-title--pink">GOBLIN</span>
-                        </article>
+                <div class="field-tabs">
+                    <input class="field-tabs__radio" type="radio" name="lore-era" id="lore-era-1" checked>
+                    <input class="field-tabs__radio" type="radio" name="lore-era" id="lore-era-2">
+                    <input class="field-tabs__radio" type="radio" name="lore-era" id="lore-era-3">
+                    <input class="field-tabs__radio" type="radio" name="lore-era" id="lore-era-4">
+                    <input class="field-tabs__radio" type="radio" name="lore-era" id="lore-era-5">
+                    <input class="field-tabs__radio" type="radio" name="lore-era" id="lore-era-6">
+                    <input class="field-tabs__radio" type="radio" name="lore-era" id="lore-era-7">
+                    <input class="field-tabs__radio" type="radio" name="lore-era" id="lore-era-8">
+
+                    <div class="field-tabs__labels" role="tablist" aria-label="Альбомні епохи">
+                        <label for="lore-era-1" role="tab">Goblin</label>
+                        <label for="lore-era-2" role="tab">Wolf</label>
+                        <label for="lore-era-3" role="tab">Cherry Bomb</label>
+                        <label for="lore-era-4" role="tab">Flower Boy</label>
+                        <label for="lore-era-5" role="tab">IGOR</label>
+                        <label for="lore-era-6" role="tab">CMIYGL</label>
+                        <label for="lore-era-7" role="tab">CHROMAKOPIA</label>
+                        <label for="lore-era-8" role="tab">DTTG</label>
                     </div>
 
-                    <div class="swiper-slide">
-                        <article class="album-card album-card--portrait album-card--wolf">
-                            <img src="img/cover-wolf1.jpg" alt="Wolf">
-                            <span class="album-title album-title--black">WOLF</span>
+                    <div class="field-tabs__panels">
+                        <article class="field-tabs__panel" id="panel-goblin" role="tabpanel">
+                            <span class="field-tabs__number">01</span>
+                            <h3>Goblin</h3>
+                            <p>Похмурий дебют із ранньою Odd Future-естетикою та внутрішнім монологом персонажів.</p>
+                            <img class="field-tabs__image" src="img/cover-goblin.webp" alt="Обкладинка альбому Goblin" loading="lazy" decoding="async">
                         </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="album-card album-card--flower">
-                            <img src="img/cover-flowerboy.jpg" alt="Flower Boy">
-                            <span class="album-title album-title--orange">FLOWER BOY</span>
+                        <article class="field-tabs__panel" id="panel-wolf" role="tabpanel">
+                            <span class="field-tabs__number">02</span>
+                            <h3>Wolf</h3>
+                            <p>Кольоровий і кінематографічний сезон із Sam, Salvatore і історією молодого персонажного світу.</p>
+                            <img class="field-tabs__image" src="img/cover-wolf1.webp" alt="Обкладинка альбому Wolf" loading="lazy" decoding="async">
                         </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="album-card album-card--cherry">
-                            <img src="img/cover-cherrybomb.jpg" alt="Cherry Bomb">
-                            <span class="album-title album-title--pink album-title--stacked">CHERRY<br>BOMB</span>
+                        <article class="field-tabs__panel" id="panel-cherry" role="tabpanel">
+                            <span class="field-tabs__number">03</span>
+                            <h3>Cherry Bomb</h3>
+                            <p>Експериментальний перехід із рок-гитарою, насиченим синтезатором і рожево-синьою візуальністю.</p>
+                            <img class="field-tabs__image" src="img/cover-cherrybomb.webp" alt="Обкладинка альбому Cherry Bomb" loading="lazy" decoding="async">
                         </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="album-card album-card--portrait album-card--igor">
-                            <img src="img/cover-igor.jpg" alt="Igor">
-                            <span class="album-title album-title--black">IGOR</span>
+                        <article class="field-tabs__panel" id="panel-flower" role="tabpanel">
+                            <span class="field-tabs__number">04</span>
+                            <h3>Flower Boy</h3>
+                            <p>Тепліший і особистіший розділ із квітковою візуальністю, автомобілями й літнім настроєм.</p>
+                            <img class="field-tabs__image" src="img/cover-flowerboy.webp" alt="Обкладинка альбому Flower Boy" loading="lazy" decoding="async">
                         </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="album-card album-card--portrait album-card--last">
-                            <img src="img/cover-cbmyt.jpg" alt="Call Me If You Get Lost">
-                            <span class="album-title album-title--blue album-title--long">CALL ME IF YOU<br>GET LOST</span>
+                        <article class="field-tabs__panel" id="panel-igor" role="tabpanel">
+                            <span class="field-tabs__number">05</span>
+                            <h3>IGOR</h3>
+                            <p>Рожева драма розриву, ревнощів і трансформації персонажа IGOR із платиновою перукою.</p>
+                            <img class="field-tabs__image" src="img/cover-igor.webp" alt="Обкладинка альбому IGOR" loading="lazy" decoding="async">
                         </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="album-card album-card--portrait album-card--chroma">
-                            <img src="img/cover-chroma+.jpg" alt="Chromakopia">
-                            <span class="album-title album-title--pink album-title--compact">CHROMAKOPIA</span>
+                        <article class="field-tabs__panel" id="panel-callme" role="tabpanel">
+                            <span class="field-tabs__number">06</span>
+                            <h3>Call Me If You Get Lost</h3>
+                            <p>Мандрівний альбом із образом Sir Baudelaire, паспортами, чемоданами й концепцією мільйонера-мрійника.</p>
+                            <img class="field-tabs__image" src="img/cover-cbmyt.webp" alt="Обкладинка альбому Call Me If You Get Lost" loading="lazy" decoding="async">
                         </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="album-card album-card--portrait album-card--dttg">
-                            <img src="img/cover-dttg.jpg" alt="Don't Tap the Glass">
-                            <span class="album-title album-title--black album-title--long">DON'T TAP<br>THE GLASS</span>
+                        <article class="field-tabs__panel" id="panel-chroma" role="tabpanel">
+                            <span class="field-tabs__number">07</span>
+                            <h3>CHROMAKOPIA</h3>
+                            <p>Зелена маска і родинна пам’ять формують напружений, майже театральний образ епохи.</p>
+                            <img class="field-tabs__image" src="img/cover-chroma+.webp" alt="Обкладинка альбому CHROMAKOPIA" loading="lazy" decoding="async">
+                        </article>
+                        <article class="field-tabs__panel" id="panel-donttap" role="tabpanel">
+                            <span class="field-tabs__number">08</span>
+                            <h3>Don't Tap the Glass</h3>
+                            <p>Танцювальна ера з рухом, спритністю і гротескним живим візуалом у стилі GLASS.</p>
+                            <img class="field-tabs__image" src="img/cover-dttg.webp" alt="Обкладинка альбому Don't Tap the Glass" loading="lazy" decoding="async">
                         </article>
                     </div>
                 </div>
 
-                <div class="album-carousel-controls">
-                    <button class="swiper-button-prev album-carousel-button" type="button" aria-label="Попередній альбом"></button>
-                    <div class="swiper-pagination album-carousel-pagination"></div>
-                    <button class="swiper-button-next album-carousel-button" type="button" aria-label="Наступний альбом"></button>
+                </div>
+
+                <div class="field-accordion" aria-label="Довідник із лору">
+                    <details>
+                        <summary>Як читати візуальні ери?</summary>
+                        <p>Колір, костюм і графічні символи одного альбому можна розглядати як окрему мову — не просто оформлення, а частину сюжету.</p>
+                    </details>
+                    <details>
+                        <summary>Чому персонажі змінюються?</summary>
+                        <p>Кожен альбом позначає іншу стадію творчого шляху: одні образи еволюціонують, інші скидаються для нового початку.</p>
+                    </details>
+                    <details>
+                        <summary>Як пов’язані обкладинки й ера?</summary>
+                        <p>Обкладинка дає найбільш стислий візуальний сигнал епохи: колір, костюм, маскування та наратив персонажа.</p>
+                    </details>
                 </div>
             </div>
         </section>
@@ -141,16 +188,17 @@
         <div class="container footer-container">
             <p class="copyright">Копірайт «© 2026 The Lore Hub»</p>
             <div class="socials">
-                <a href="#" class="social-link"><img src="img/apple-music.png" alt="Apple Music"> Apple Music</a>
-                <a href="#" class="social-link"><img src="img/spotik.png" alt="Spotify"> Spotify</a>
-                <a href="#" class="social-link"><img src="img/TikTok_Logo_1.png" alt="TikTok"> TikTok</a>
-                <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.png" alt="Instagram"></a>
-                <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.png" alt="Twitter"></a>
+                <a href="#" class="social-link"><img src="img/apple-music.webp" alt="Apple Music"> Apple Music</a>
+                <a href="#" class="social-link"><img src="img/spotik.webp" alt="Spotify"> Spotify</a>
+                <a href="#" class="social-link"><img src="img/TikTok_Logo_1.webp" alt="TikTok"> TikTok</a>
+                <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.webp" alt="Instagram"></a>
+                <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.webp" alt="Twitter"></a>
             </div>
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="js/script.js"></script>
+    <script src="static/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="static/js/pr4-plugins.js"></script>
 </body>
 </html>

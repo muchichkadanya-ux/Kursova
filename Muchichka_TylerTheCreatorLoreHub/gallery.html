@@ -3,11 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Візуальний архів фотосесій, концертних образів і лукбуків Tyler, the Creator.">
+  <meta name="keywords" content="Tyler the Creator, галерея, фотосесії, лукбуки, концерти, візуальний архів">
+  <meta name="author" content="Tyler Lore Hub">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#242426">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Галерея | Tyler Lore Hub">
+  <meta property="og:description" content="Концертні образи, фотосесії та Le FLEUR-естетика Тайлера.">
+  <meta property="og:image" content="https://yourusername.github.io/Kursova/img/Tlook2.webp">
+  <meta property="og:locale" content="uk_UA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Галерея | Tyler Lore Hub">
+  <meta name="twitter:description" content="Візуальний архів образів Tyler, the Creator.">
+  <meta name="twitter:image" content="https://yourusername.github.io/Kursova/img/Tlook2.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>Gallery | Tyler Lore Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="static/css/b8.min.css">
+  <link rel="stylesheet" href="static/css/theme.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
 </head>
 <body class="gallery-page">
   <header class="header">
@@ -51,17 +68,18 @@
 
       <div class="search-bar">
         <img src="img/search-icon.svg" alt="Search" class="search-icon">
-        <input type="text" placeholder="Search track or album...">
+        <input type="text" aria-label="Пошук треку або альбому" placeholder="Search track or album...">
       </div>
-      <button class="theme-toggle" type="button" aria-label="Увімкнути темну тему" title="Змінити тему">
+      <button class="theme-toggle" type="button" aria-label="Темна тема" aria-pressed="false" title="Змінити тему">
         <span class="theme-toggle-icon" aria-hidden="true">◐</span>
       </button>
     </div>
   </header>
 
   <main class="gallery-main">
-    <section class="gallery-top-banner">
+    <section class="gallery-top-banner" data-aos="fade-down" data-aos-duration="650">
       <div class="gallery-banner-inner">
+        <p class="page-section-eyebrow">Visual archive</p>
         <h1>Візуальний архів &amp; Лукбуки</h1>
       </div>
     </section>
@@ -71,23 +89,23 @@
         <h2>Переглянути фотоархів</h2>
 
         <div class="gallery-grid">
-          <article class="gallery-card gallery-card--portrait">
+          <article class="gallery-card gallery-card--portrait" tabindex="0" data-aos="fade-right" data-aos-duration="700">
             <div class="gallery-photo">
-              <img src="img/Tlook1.jpg" alt="Tyler in photoshoot">
+              <img src="img/Tlook1.webp" alt="Tyler in photoshoot" loading="lazy" decoding="async">
             </div>
             <div class="gallery-card-label">3 фотосесій</div>
           </article>
 
-          <article class="gallery-card gallery-card--le-fleur">
+          <article class="gallery-card gallery-card--le-fleur" tabindex="0" data-aos="fade-up" data-aos-delay="120" data-aos-duration="700">
             <div class="gallery-photo">
-              <img src="img/Tlook2.jpg" alt="Le Fleur style">
+              <img src="img/Tlook2.webp" alt="Le Fleur style" loading="lazy" decoding="async">
             </div>
             <div class="gallery-card-caption">Le Fleur</div>
           </article>
 
-          <article class="gallery-card gallery-card--concert">
+          <article class="gallery-card gallery-card--concert" tabindex="0" data-aos="fade-left" data-aos-delay="240" data-aos-duration="700">
             <div class="gallery-photo">
-              <img src="img/Tlook4.jpg" alt="Tyler at concert">
+              <img src="img/Tlook4.webp" alt="Tyler at concert" loading="lazy" decoding="async">
             </div>
             <div class="gallery-card-label">3 концертів</div>
           </article>
@@ -100,15 +118,17 @@
     <div class="container footer-container">
       <p class="copyright">Копірайт «© 2026 The Lore Hub»</p>
       <div class="socials">
-        <a href="#" class="social-link"><img src="img/apple-music.png" alt="Apple Music"> Apple Music</a>
-        <a href="#" class="social-link"><img src="img/spotik.png" alt="Spotify"> Spotify</a>
-        <a href="#" class="social-link"><img src="img/TikTok_Logo_1.png" alt="TikTok"> TikTok</a>
-        <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.png" alt="Instagram"></a>
-        <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.png" alt="Twitter"></a>
+        <a href="#" class="social-link"><img src="img/apple-music.webp" alt="Apple Music"> Apple Music</a>
+        <a href="#" class="social-link"><img src="img/spotik.webp" alt="Spotify"> Spotify</a>
+        <a href="#" class="social-link"><img src="img/TikTok_Logo_1.webp" alt="TikTok"> TikTok</a>
+        <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.webp" alt="Instagram"></a>
+        <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.webp" alt="Twitter"></a>
       </div>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script src="static/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="static/js/pr4-plugins.js"></script>
 </body>
 </html>

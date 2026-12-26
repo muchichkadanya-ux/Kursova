@@ -3,7 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style/style.css">
+    <meta name="description" content="Tyler Lore Hub — дослідження еволюції альбомів, образів, моди та візуального світу Tyler, the Creator.">
+    <meta name="keywords" content="Tyler the Creator, Lore Hub, альбоми, IGOR, CHROMAKOPIA, дискографія, модна естетика">
+    <meta name="author" content="Tyler Lore Hub">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#F8D7DA">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tyler Lore Hub">
+    <meta property="og:description" content="Досліджуй еволюцію персонажів, музику та візуальну естетику Tyler, the Creator.">
+    <meta property="og:image" content="https://yourusername.github.io/Kursova/img/collage-main-banner.webp">
+    <meta property="og:locale" content="uk_UA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tyler Lore Hub">
+    <meta name="twitter:description" content="Музика, образи й візуальна ера Tyler, the Creator.">
+    <meta name="twitter:image" content="https://yourusername.github.io/Kursova/img/collage-main-banner.webp">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="static/css/b8.min.css">
+    <link rel="stylesheet" href="static/css/theme.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
@@ -52,9 +69,9 @@
       </nav>
       <div class="search-bar">
         <img src="img/search-icon.svg" alt="Search" class="search-icon">
-        <input type="text" placeholder="Search track or album...">
+        <input type="text" aria-label="Пошук треку або альбому" placeholder="Search track or album...">
       </div>
-      <button class="theme-toggle" type="button" aria-label="Увімкнути темну тему" title="Змінити тему">
+      <button class="theme-toggle" type="button" aria-label="Темна тема" aria-pressed="false" title="Змінити тему">
         <span class="theme-toggle-icon" aria-hidden="true">◐</span>
       </button>
     </div>
@@ -65,7 +82,12 @@
     <section class="hero-gallery">
       <div class="container hero-container">
         <!-- Замість картинки можна підставити колаж асетів -->
-        <img src="img/collage-main-banner.png.jpg" alt="Tyler Collages" class="hero-image">
+        <img
+          src="img/collage-main-banner.png.webp"
+          data-light-src="img/collage-main-banner.png.webp"
+          data-dark-src="img/collage-main-banner-dark.webp"
+          alt="Tyler Collages"
+          class="hero-image" loading="lazy" decoding="async">
       </div>
       <!-- Banner Section -->
       <div class="banner-section">
@@ -76,31 +98,84 @@
       </div>
     </section>
 
+    <section class="home-flip-section" aria-labelledby="lore-cards-title">
+      <div class="home-flip-inner">
+        <header class="home-flip-header">
+          <p>Explore the Lore</p>
+          <h2 id="lore-cards-title">Три сторони світу Тайлера</h2>
+        </header>
+
+        <div class="flip-grid" aria-label="Основні напрямки Lore Hub">
+          <article class="flip-card" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__face flip-card__face--front">
+                <img class="flip-card__image" src="img/Tlook4.webp" alt="Tyler the Creator на сцені в квітковій сорочці" loading="lazy" decoding="async">
+                <h3 class="flip-card__title">Музичний світ</h3>
+                <p class="flip-card__hint">Звуки, альбоми та еволюція</p>
+              </div>
+              <div class="flip-card__face flip-card__face--back">
+                <span>Дослідження</span>
+                <p>Від Odd Future до масштабних сценічних проєктів — прослідкуй зміну звуку й естетики.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__face flip-card__face--front">
+                <img class="flip-card__image" src="img/Tlook3.webp" alt="Модний образ Tyler the Creator у панамі та помаранчевому жакеті" loading="lazy" decoding="async">
+                <h3 class="flip-card__title">Стиль і мода</h3>
+                <p class="flip-card__hint">GOLF WANG і Le FLEUR*</p>
+              </div>
+              <div class="flip-card__face flip-card__face--back">
+                <span>Естетика</span>
+                <p>Сміливий одяг перетворює кожну епоху на окрему візуальну мову.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__face flip-card__face--front">
+                <img class="flip-card__image" src="img/Tlook2.webp" alt="Портрет Tyler the Creator у костюмі та окулярах для візуального архіву" loading="lazy" decoding="async">
+                <h3 class="flip-card__title">Візуальний архів</h3>
+                <p class="flip-card__hint">Фото, ери та візуальні деталі</p>
+              </div>
+              <div class="flip-card__face flip-card__face--back">
+                <span>Архів</span>
+                <p>Збирай персонажів, сценічні образи й ключові візуальні символи в єдину історію.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Navigation Cards Section -->
     <section class="cards-section" id="explore">
       <div class="container cards-container">
         <h2 class="section-title">Досліджуй Tyler Lore Hub</h2>
         
         <!-- Card 1 -->
-        <div class="card card-left">
+        <div class="card card-left" data-aos="fade-right" data-aos-duration="700">
           <div class="card-image-wrapper">
-            <img src="img/TylerAlbums.jpg" alt="Дивитися творчість">
+            <img src="img/TylerAlbums.webp" alt="Дивитися творчість" loading="lazy" decoding="async">
           </div>
           <a href="discography.html" class="card-btn btn-cream">Дивитися творчість</a>
         </div>
 
         <!-- Card 2 (Center) -->
-        <div class="card card-center">
+        <div class="card card-center" data-aos="fade-up" data-aos-delay="120" data-aos-duration="700">
           <div class="card-image-wrapper green-bg">
-            <img src="img/st%20chroma%20profile%20picture.jpg" alt="Читати історію">
+            <img src="img/st%20chroma%20profile%20picture.webp" alt="Читати історію" loading="lazy" decoding="async">
           </div>
           <a href="biography.html" class="card-btn btn-green">Читати історію</a>
         </div>
 
         <!-- Card 3 -->
-        <div class="card card-right">
+        <div class="card card-right" data-aos="fade-left" data-aos-delay="240" data-aos-duration="700">
           <div class="card-image-wrapper">
-            <img src="img/Toncar.jpg" alt="Дивитися фото">
+            <img src="img/Toncar.webp" alt="Дивитися фото" loading="lazy" decoding="async">
           </div>
           <a href="gallery.html" class="card-btn btn-cream">Дивитися фото</a>
         </div>
@@ -114,15 +189,17 @@
     <div class="container footer-container">
       <p class="copyright">Копірайт «© 2026 The Lore Hub»</p>
       <div class="socials">
-        <a href="#" class="social-link"><img src="img/apple-music.png" alt="Apple Music"> Apple Music</a>
-        <a href="#" class="social-link"><img src="img/spotik.png" alt="Spotify"> Spotify</a>
-        <a href="#" class="social-link"><img src="img/TikTok_Logo_1.png" alt="TikTok"> TikTok</a>
-        <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.png" alt="Instagram"></a>
-        <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.png" alt="Twitter"></a>
+        <a href="#" class="social-link"><img src="img/apple-music.webp" alt="Apple Music"> Apple Music</a>
+        <a href="#" class="social-link"><img src="img/spotik.webp" alt="Spotify"> Spotify</a>
+        <a href="#" class="social-link"><img src="img/TikTok_Logo_1.webp" alt="TikTok"> TikTok</a>
+        <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.webp" alt="Instagram"></a>
+        <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.webp" alt="Twitter"></a>
       </div>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script src="static/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="static/js/pr4-plugins.js"></script>
 </body>
 </html>                     

@@ -107,6 +107,31 @@ body {
   transform: translateY(-2px) scale(0.97);
 }
 
+.gallery-card.is-pressed {
+  animation: gallery-card-press 300ms ease;
+}
+
+.gallery-card:focus-visible {
+  outline: 3px solid #e53935;
+  outline-offset: 5px;
+  border-radius: 18px;
+}
+
+@keyframes gallery-card-press {
+  0% {
+    transform: translateY(-2px) scale(1);
+  }
+
+  50% {
+    transform: translateY(0) scale(0.96);
+    filter: brightness(0.94);
+  }
+
+  100% {
+    transform: translateY(-2px) scale(1);
+  }
+}
+
 .gallery-card--le-fleur {
   width: 300px;
   min-width: 240px;
@@ -3366,7 +3391,7 @@ body {
     overflow: hidden;
     background:
       linear-gradient(180deg, rgba(20, 17, 18, 0.08) 8%, rgba(20, 17, 18, 0.18) 42%, rgba(20, 17, 18, 0.86) 100%),
-      url("../img/collage-main-banner.png.jpg") center 38% / cover no-repeat;
+      url("../img/collage-main-banner.png.webp") center 38% / cover no-repeat;
     text-align: left;
   }
 
@@ -3940,7 +3965,7 @@ body {
     overflow: hidden;
     background:
       linear-gradient(180deg, rgba(20, 17, 18, 0.02) 0%, rgba(20, 17, 18, 0.12) 42%, #2d1f23 100%),
-      url("../img/collage-main-banner.png.jpg") left top / auto 72% no-repeat;
+      url("../img/collage-main-banner.png.webp") left top / auto 72% no-repeat;
     background-color: #2d1f23;
   }
 
@@ -4043,7 +4068,7 @@ body {
     overflow: hidden;
     background:
       linear-gradient(180deg, rgba(20, 17, 18, 0.08) 8%, rgba(20, 17, 18, 0.18) 42%, rgba(20, 17, 18, 0.86) 100%),
-      url("../img/collage-main-banner.png.jpg") center 38% / cover no-repeat;
+      url("../img/collage-main-banner.png.webp") center 38% / cover no-repeat;
     text-align: left;
   }
 
@@ -4294,6 +4319,7 @@ body {
   --theme-elevated: #3A3034;
   --theme-text: #FFF7F3;
   --theme-muted: #D9CDD0;
+  --theme-label: #D9CDD0;
   --theme-border: rgba(255, 255, 255, 0.12);
   --theme-header: #171718;
   --theme-banner: #35282C;
@@ -4462,4 +4488,208 @@ body {
 :root[data-theme="dark"] .biography-facts li:last-child {
   border-bottom: 0;
   margin-bottom: 0;
+}
+
+/* Rose and cream light theme */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --theme-canvas: #FAF5F1;
+  --theme-surface: #F5E3E9;
+  --theme-elevated: #FFF9FA;
+  --theme-text: #23191D;
+  --theme-muted: #4C3940;
+  --theme-label: #5D454D;
+  --theme-border: rgba(45, 31, 35, 0.14);
+  --theme-header: #F5E3E9;
+  --theme-banner: #F5B8CF;
+  --theme-accent: #B42343;
+  --theme-pink: #F5B8CF;
+}
+
+:root[data-theme="light"] body,
+:root[data-theme="light"] .index-page,
+:root[data-theme="light"] .discography-page,
+:root[data-theme="light"] .gallery-page,
+:root[data-theme="light"] .biography-page,
+:root[data-theme="light"] .discography-main,
+:root[data-theme="light"] .gallery-main,
+:root[data-theme="light"] .biography-page-main,
+:root[data-theme="light"] .index-page .hero-gallery,
+:root[data-theme="light"] .index-page .cards-section,
+:root[data-theme="light"] .gallery-showcase,
+:root[data-theme="light"] .biography-content {
+  background: var(--theme-canvas) !important;
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="light"] .header,
+:root[data-theme="light"] .footer {
+  background: var(--theme-header) !important;
+  color: var(--theme-text) !important;
+  border-color: var(--theme-border) !important;
+}
+
+:root[data-theme="light"] .logo,
+:root[data-theme="light"] .copyright,
+:root[data-theme="light"] .social-link {
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="light"] .index-page .banner-section,
+:root[data-theme="light"] .discography-title,
+:root[data-theme="light"] .discography-select,
+:root[data-theme="light"] .gallery-top-banner,
+:root[data-theme="light"] .biography-hero {
+  background: var(--theme-banner) !important;
+  color: var(--theme-text) !important;
+  border-color: var(--theme-accent) !important;
+}
+
+:root[data-theme="light"] .main-title,
+:root[data-theme="light"] .discography-select h2,
+:root[data-theme="light"] .gallery-top-banner h1,
+:root[data-theme="light"] .biography-title {
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="light"] .main-subtitle {
+  color: var(--theme-muted) !important;
+}
+
+:root[data-theme="light"] .section-title,
+:root[data-theme="light"] .gallery-showcase h2,
+:root[data-theme="light"] .biography-facts h2 {
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="light"] .index-page .card,
+:root[data-theme="light"] .index-page .card-center,
+:root[data-theme="light"] .discography-shell,
+:root[data-theme="light"] .album-card,
+:root[data-theme="light"] .gallery-card,
+:root[data-theme="light"] .biography-description,
+:root[data-theme="light"] .biography-facts {
+  border-color: var(--theme-border) !important;
+  background: var(--theme-elevated) !important;
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="light"] .biography-copy p,
+:root[data-theme="light"] .biography-facts li,
+:root[data-theme="light"] .discography-page p {
+  color: var(--theme-muted) !important;
+}
+
+:root[data-theme="light"] .btn-cream,
+:root[data-theme="light"] .album-title {
+  background: var(--theme-surface) !important;
+  color: var(--theme-text) !important;
+  text-shadow: none !important;
+}
+
+:root[data-theme="light"] .gallery-card-label,
+:root[data-theme="light"] .gallery-card-caption {
+  background: var(--theme-surface) !important;
+  color: var(--theme-label) !important;
+  text-shadow: none !important;
+}
+
+:root[data-theme="light"] .btn-green,
+:root[data-theme="light"] .biography-cta {
+  background: var(--theme-banner) !important;
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="light"] .nav-link,
+:root[data-theme="light"] .search-bar {
+  background: var(--theme-surface) !important;
+  color: var(--theme-text) !important;
+  border-color: var(--theme-border) !important;
+}
+
+:root[data-theme="light"] .nav-link.active,
+:root[data-theme="light"] .nav-link:hover,
+:root[data-theme="light"] .nav-link:focus-visible {
+  background: var(--theme-pink) !important;
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="light"] .search-bar input {
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="light"] .search-bar input::placeholder {
+  color: var(--theme-label);
+  opacity: 1;
+}
+
+:root[data-theme="light"] .theme-toggle,
+:root[data-theme="light"] .menu-toggle {
+  border-color: var(--theme-accent) !important;
+  background: var(--theme-elevated) !important;
+  color: var(--theme-accent) !important;
+}
+
+:root[data-theme="light"] .theme-toggle:hover,
+:root[data-theme="light"] .theme-toggle:focus-visible,
+:root[data-theme="light"] .menu-toggle:hover,
+:root[data-theme="light"] .menu-toggle:focus-visible {
+  background: var(--theme-surface) !important;
+}
+
+:root[data-theme="light"] .menu-toggle span {
+  background: var(--theme-accent) !important;
+}
+
+:root[data-theme="light"] .card-image-wrapper.green-bg {
+  background: var(--theme-pink) !important;
+}
+
+:root[data-theme="light"] :is(a, button, input):focus-visible {
+  outline: 3px solid var(--theme-accent);
+  outline-offset: 3px;
+}
+
+:root[data-theme="dark"] .btn-green {
+  background: #2F5932 !important;
+  color: #FFFFFF !important;
+}
+
+:root[data-theme="dark"] .gallery-card-label,
+:root[data-theme="dark"] .gallery-card-caption {
+  background: var(--theme-elevated) !important;
+  color: var(--theme-label) !important;
+  text-shadow: none !important;
+}
+
+:root[data-theme="dark"] .album-title {
+  background: var(--theme-elevated) !important;
+  color: var(--theme-text) !important;
+  text-shadow: none !important;
+}
+
+:root[data-theme="dark"] .discography-select h2 {
+  color: var(--theme-text) !important;
+}
+
+:root[data-theme="dark"] .search-bar input::placeholder {
+  color: #454545;
+  opacity: 1;
+}
+
+@media (max-width: 760px) {
+  :root[data-theme="light"] .index-page .hero-gallery,
+  :root[data-theme="dark"] .index-page .hero-gallery {
+    background-image:
+      linear-gradient(180deg, rgba(20, 17, 18, 0.08) 8%, rgba(20, 17, 18, 0.18) 42%, rgba(20, 17, 18, 0.86) 100%),
+      url("../img/collage-main-banner.png.webp") !important;
+    background-position: center 38% !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-color: var(--theme-banner) !important;
+  }
+
+  :root[data-theme="dark"] .index-page .hero-gallery {
+    background-image: url("../img/collage-main-banner-dark.webp") !important;
+  }
 }

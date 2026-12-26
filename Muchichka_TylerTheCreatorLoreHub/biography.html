@@ -3,7 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style/style.css">
+    <meta name="description" content="Біографія Tyler, the Creator: творчий шлях, Odd Future, альбоми, бренди GOLF WANG і Le FLEUR*.">
+    <meta name="keywords" content="Tyler the Creator, біографія, Odd Future, GOLF WANG, Le FLEUR, Tyler Okonma">
+    <meta name="author" content="Tyler Lore Hub">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#F8D7DA">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Біографія | Tyler Lore Hub">
+    <meta property="og:description" content="Шлях Тайлера Оконма від Odd Future до сольної музичної та модної кар’єри.">
+    <meta property="og:image" content="https://yourusername.github.io/Kursova/img/Tsit-removebg.webp">
+    <meta property="og:locale" content="uk_UA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Біографія | Tyler Lore Hub">
+    <meta name="twitter:description" content="Біографія й ключові факти про Tyler, the Creator.">
+    <meta name="twitter:image" content="https://yourusername.github.io/Kursova/img/Tsit-removebg.webp">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="static/css/b8.min.css">
+    <link rel="stylesheet" href="static/css/theme.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
@@ -52,9 +69,9 @@
 
             <div class="search-bar">
                 <img src="img/search-icon.svg" alt="Search" class="search-icon">
-                <input type="text" placeholder="Search track or album...">
+                <input type="text" aria-label="Пошук треку або альбому" placeholder="Search track or album...">
             </div>
-            <button class="theme-toggle" type="button" aria-label="Увімкнути темну тему" title="Змінити тему">
+            <button class="theme-toggle" type="button" aria-label="Темна тема" aria-pressed="false" title="Змінити тему">
                 <span class="theme-toggle-icon" aria-hidden="true">◐</span>
             </button>
         </div>
@@ -62,11 +79,12 @@
 
     <main class="biography-page-main">
         <section class="biography-hero">
+            <p class="page-section-eyebrow">Artist profile</p>
             <h1 class="biography-title">Про Тайлера Оконму</h1>
         </section>
 
         <section class="biography-content container">
-            <div class="biography-copy">
+            <div class="biography-copy" data-aos="fade-right" data-aos-duration="700">
                 <div class="biography-description">
                     <p>
                         Тайлер Оконма (Tyler, The Creator) — американський репер, музичний продюсер,
@@ -95,8 +113,8 @@
                 </div>
             </div>
 
-            <div class="biography-photo">
-                <img src="img/Tsit-removebg.png" alt="Tyler The Creator">
+            <div class="biography-photo" data-aos="fade-left" data-aos-duration="700" data-aos-delay="120">
+                <img src="img/Tsit-removebg.webp" alt="Tyler The Creator" loading="lazy" decoding="async">
             </div>
         </section>
     </main>
@@ -105,15 +123,17 @@
         <div class="container footer-container">
             <p class="copyright">Копірайт «© 2026 The Lore Hub»</p>
             <div class="socials">
-                <a href="#" class="social-link"><img src="img/apple-music.png" alt="Apple Music"> Apple Music</a>
-                <a href="#" class="social-link"><img src="img/spotik.png" alt="Spotify"> Spotify</a>
-                <a href="#" class="social-link"><img src="img/TikTok_Logo_1.png" alt="TikTok"> TikTok</a>
-                <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.png" alt="Instagram"></a>
-                <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.png" alt="Twitter"></a>
+                <a href="#" class="social-link"><img src="img/apple-music.webp" alt="Apple Music"> Apple Music</a>
+                <a href="#" class="social-link"><img src="img/spotik.webp" alt="Spotify"> Spotify</a>
+                <a href="#" class="social-link"><img src="img/TikTok_Logo_1.webp" alt="TikTok"> TikTok</a>
+                <a href="#" class="social-icon-btn"><img src="img/Instagram_Symbol_1.webp" alt="Instagram"></a>
+                <a href="#" class="social-icon-btn"><img src="img/Twitter-logo.webp" alt="Twitter"></a>
             </div>
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="static/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="static/js/pr4-plugins.js"></script>
 </body>
 </html>

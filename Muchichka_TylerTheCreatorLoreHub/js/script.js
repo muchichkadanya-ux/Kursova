@@ -1,17 +1,24 @@
 const menuToggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.nav');
-const interactiveElements = document.querySelectorAll('a, button, .album-card');
+const interactiveElements = document.querySelectorAll('a, button, .album-card, .gallery-card');
 const themeToggle = document.querySelector('.theme-toggle');
+const heroImage = document.querySelector('.hero-image');
 
 function applyTheme(theme) {
 	document.documentElement.dataset.theme = theme;
+
+	if (heroImage) {
+		const source = theme === 'dark' ? heroImage.dataset.darkSrc : heroImage.dataset.lightSrc;
+		if (source) {
+			heroImage.src = source;
+		}
+	}
 
 	if (!themeToggle) {
 		return;
 	}
 
 	const isDark = theme === 'dark';
-	themeToggle.setAttribute('aria-label', isDark ? 'Увімкнути світлу тему' : 'Увімкнути темну тему');
 	themeToggle.setAttribute('aria-pressed', String(isDark));
 	themeToggle.querySelector('.theme-toggle-icon')?.replaceChildren(document.createTextNode(isDark ? '☀' : '◐'));
 }
@@ -96,7 +103,7 @@ if (document.readyState === 'loading') {
 }
 
 interactiveElements.forEach((element) => {
-	element.addEventListener('click', () => {
+	function pressElement() {
 		element.classList.remove('is-pressed');
 		void element.offsetWidth;
 		element.classList.add('is-pressed');
@@ -104,48 +111,17 @@ interactiveElements.forEach((element) => {
 		setTimeout(() => {
 			element.classList.remove('is-pressed');
 		}, 300);
-	});
+	}
+
+	element.addEventListener('click', pressElement);
+
+	if (element.classList.contains('gallery-card')) {
+		element.addEventListener('keydown', (event) => {
+			if (event.key === 'Enter' || event.key === ' ') {
+				event.preventDefault();
+				pressElement();
+			}
+		});
+	}
 });
 
-const albumCarousel = document.querySelector('.album-carousel');
-
-if (albumCarousel && typeof Swiper !== 'undefined') {
-	new Swiper(albumCarousel, {
-		slidesPerView: 1.15,
-		spaceBetween: 14,
-		slidesPerGroup: 1,
-		touchRatio: 1,
-		grabCursor: true,
-		keyboard: {
-			enabled: true,
-		},
-		a11y: {
-			enabled: true,
-			prevSlideMessage: 'Попередній альбом',
-			nextSlideMessage: 'Наступний альбом',
-		},
-		pagination: {
-			el: albumCarousel.querySelector('.album-carousel-pagination'),
-			type: 'bullets',
-			clickable: true,
-		},
-		navigation: {
-			nextEl: albumCarousel.querySelector('.swiper-button-next'),
-			prevEl: albumCarousel.querySelector('.swiper-button-prev'),
-		},
-		breakpoints: {
-			480: {
-				slidesPerView: 2,
-				spaceBetween: 16,
-			},
-			768: {
-				slidesPerView: 3,
-				spaceBetween: 18,
-			},
-			1100: {
-				slidesPerView: 4,
-				spaceBetween: 18,
-			},
-		},
-	});
-}
