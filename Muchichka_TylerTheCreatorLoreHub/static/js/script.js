@@ -82,11 +82,22 @@ function initializeEntranceAnimations() {
 	const entranceElements = document.querySelectorAll(
 		'.header, .hero-image, .main-title, .main-subtitle, .cards-section, ' +
 		'.discography-title, .discography-shell, .gallery-top-banner, ' +
-		'.gallery-showcase, .biography-hero, .biography-content'
+		'.gallery-showcase, .gallery-card, .biography-hero, .biography-content'
 	);
 
 	entranceElements.forEach((element) => {
 		element.classList.add('entrance-animation');
+	});
+
+	document.querySelectorAll('.gallery-card').forEach((card) => {
+		card.classList.add('gallery-card-enter');
+		const removeEntryAnimation = (event) => {
+			if (event.animationName.startsWith('gallery-card-enter')) {
+				card.classList.remove('gallery-card-enter');
+				card.removeEventListener('animationend', removeEntryAnimation);
+			}
+		};
+		card.addEventListener('animationend', removeEntryAnimation);
 	});
 
 	setTimeout(() => {

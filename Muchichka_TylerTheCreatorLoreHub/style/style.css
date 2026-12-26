@@ -594,6 +594,43 @@ body {
   }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .gallery-card.gallery-card-enter {
+    animation-duration: 1400ms;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+    animation-fill-mode: both;
+  }
+
+  .gallery-card:nth-child(1).gallery-card-enter {
+    animation-name: gallery-card-enter-left;
+  }
+
+  .gallery-card:nth-child(2).gallery-card-enter {
+    animation-name: gallery-card-enter-bottom;
+    animation-delay: 120ms;
+  }
+
+  .gallery-card:nth-child(3).gallery-card-enter {
+    animation-name: gallery-card-enter-right;
+    animation-delay: 240ms;
+  }
+
+  @keyframes gallery-card-enter-left {
+    from { opacity: 0; transform: translateX(-72px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes gallery-card-enter-bottom {
+    from { opacity: 0; transform: translateY(72px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes gallery-card-enter-right {
+    from { opacity: 0; transform: translateX(72px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .entrance-animation,
   .entrance-animation.is-visible {
